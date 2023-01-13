@@ -1,1 +1,1 @@
-Welcome to the API-project wiki!
+Welcome to the PurrBnB App home!
