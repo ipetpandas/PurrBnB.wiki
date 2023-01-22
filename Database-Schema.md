@@ -1,3 +1,3 @@
 ![airbnb-dbdiagram]
 
-[airbnb-dbdiagram]: ../assets/airbnb_dbdiagram.png
+[airbnb-dbdiagram]: https://i.imgur.com/ezd5521.png
